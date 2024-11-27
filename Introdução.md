@@ -1,4 +1,4 @@
-Este projeto é um portfólio online criado com HTML e CSS. Ele foi desenvolvido para apresentar informações profissionais e acadêmicas, destacar trabalhos realizados e oferecer uma forma de contato direto. O design foi pensado para ser simples, moderno e responsivo, com um foco na usabilidade.
+Esse é um portfólio online que criei para mostrar meus trabalhos, minhas experiências e facilitar o contato com possíveis clientes ou empresas. Usei HTML para estruturar o site e CSS para deixar o design mais atrativo e funcional. O objetivo foi criar algo simples, mas que representasse bem quem eu sou como estudante de Design.
 
 o modelo  pensado por mim foi esse:
 
